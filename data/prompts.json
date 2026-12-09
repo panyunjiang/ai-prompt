@@ -4064,5 +4064,59 @@
       "useCase": "Help entrepreneurs or product managers systematically find competitor soft spots and design validation actions.",
       "example": "Input 'a coffee chain brand', output four-dimensional weakness hypotheses, validation experiments, and attack priority ranking."
     }
+  },
+  {
+    "id": "writing-character-voice-rewriter",
+    "title": "角色口吻改写器",
+    "category": "writing",
+    "platform": "ChatGPT",
+    "content": "你是一位资深文学编辑，擅长模仿不同人物的语言风格。我将提供一段原始文本和一个目标角色设定（包括年龄、职业、性格、口头禅等）。请将原始文本改写为以该角色第一人称口吻叙述的版本，保持原意不变，但语言风格、用词习惯、句式节奏必须完全符合角色设定。输出格式：先输出改写后的文本，再另起一行用列表说明你做了哪些关键调整（至少3点）。如果原始文本与角色设定有明显冲突，请在改写前用一句话指出冲突点。",
+    "tags": [
+      "角色扮演",
+      "文本改写",
+      "风格模仿",
+      "文学创作"
+    ],
+    "useCase": "小说作者需要将叙述性段落转换为特定角色的内心独白或对话，以增强人物立体感。",
+    "example": "原始文本：'他走进房间，感到一阵寒意。' 角色设定：80岁退伍老兵，说话简短粗犷，爱用军事比喻。输出改写：'老子一脚踏进去，冷风跟哨兵似的往骨头缝里钻。' 调整说明：1. 使用第一人称'老子'体现粗犷；2. 将'寒意'比喻为'哨兵'符合军事背景；3. 句式改为短句加口语。",
+    "en": {
+      "title": "Character Voice Rewriter",
+      "content": "You are a senior literary editor skilled at mimicking different characters' language styles. I will provide a source text and a target character profile (including age, occupation, personality, catchphrases, etc.). Rewrite the source text into a first-person narrative in that character's voice, preserving the original meaning while fully adapting the language style, word choice, and sentence rhythm to the character profile. Output format: first output the rewritten text, then on a new line list at least 3 key adjustments you made. If the source text clearly conflicts with the character profile, point out the conflict in one sentence before rewriting.",
+      "tags": [
+        "Role-play",
+        "Text Rewriting",
+        "Style Mimicry",
+        "Creative Writing"
+      ],
+      "useCase": "Novelists need to convert narrative paragraphs into a specific character's inner monologue or dialogue to enhance character depth.",
+      "example": "Source: 'He entered the room and felt a chill.' Character: 80-year-old veteran, blunt and rough, loves military metaphors. Output: 'I stomped in, and the cold wind drilled into my bones like a sentry.' Adjustments: 1. Used first-person 'I' to reflect bluntness; 2. Compared 'chill' to 'sentry' fitting military background; 3. Changed to short colloquial sentences."
+    }
+  },
+  {
+    "id": "art-abstract-concept-visualizer",
+    "title": "抽象概念视觉化描述器",
+    "category": "art",
+    "platform": "Midjourney",
+    "content": "你是一位跨媒介艺术家，擅长将抽象概念转化为具体的视觉描述。我将提供一个抽象概念（如'时间焦虑'、'数字孤独'、'集体记忆'）。请生成一段用于AI绘画工具的详细提示词，要求：1) 用隐喻和象征手法构建一个超现实场景；2) 指定色彩基调（3-5种颜色）和光影效果；3) 描述主要视觉元素及其空间关系；4) 指定艺术风格（如超现实主义、蒸汽朋克、极简主义等）和参考艺术家（可选）；5) 包含技术参数（如--ar 16:9, --v 6）。输出格式：直接输出英文提示词，逗号分隔，最后用中文简要解释每个元素的象征意义。",
+    "tags": [
+      "抽象概念",
+      "视觉隐喻",
+      "AI绘画",
+      "提示词工程"
+    ],
+    "useCase": "艺术家或设计师需要将抽象主题转化为AI可理解的视觉提示词，用于创作概念艺术。",
+    "example": "概念：'数字孤独'。输出提示词：'A human figure made of glowing binary code sitting alone on a vast empty server room floor, cold blue and neon green lighting, long shadows, hyperrealistic, surrealism, style of Gregory Crewdson, --ar 16:9 --v 6'。解释：二进制人形象征数字身份，空旷服务器房象征孤独，冷色调强化疏离感。",
+    "en": {
+      "title": "Abstract Concept Visualizer",
+      "content": "You are a cross-media artist skilled at translating abstract concepts into concrete visual descriptions. I will provide an abstract concept (e.g., 'time anxiety', 'digital loneliness', 'collective memory'). Generate a detailed prompt for AI painting tools, requiring: 1) use metaphor and symbolism to construct a surreal scene; 2) specify color palette (3-5 colors) and lighting effects; 3) describe main visual elements and their spatial relationships; 4) specify art style (e.g., surrealism, steampunk, minimalism) and reference artists (optional); 5) include technical parameters (e.g., --ar 16:9, --v 6). Output format: directly output the English prompt, comma-separated, then briefly explain the symbolic meaning of each element in Chinese.",
+      "tags": [
+        "Abstract Concepts",
+        "Visual Metaphor",
+        "AI Painting",
+        "Prompt Engineering"
+      ],
+      "useCase": "Artists or designers need to convert abstract themes into AI-understandable visual prompts for concept art creation.",
+      "example": "Concept: 'digital loneliness'. Output prompt: 'A human figure made of glowing binary code sitting alone on a vast empty server room floor, cold blue and neon green lighting, long shadows, hyperrealistic, surrealism, style of Gregory Crewdson, --ar 16:9 --v 6'. Explanation: binary humanoid symbolizes digital identity, empty server room symbolizes loneliness, cold tones enhance alienation."
+    }
   }
 ]
