@@ -4199,5 +4199,86 @@
       "useCase": "Helps learners deeply understand complex concepts through the Feynman Technique, identify knowledge gaps, and reinforce memory.",
       "example": "Input 'recursive functions'; the AI explains recursion in simple terms, lists common misconceptions (e.g., forgetting the base case), uses Russian nesting dolls as an analogy, and designs questions for the user to answer."
     }
+  },
+  {
+    "id": "coding-code-review-checklist",
+    "title": "代码审查清单生成器",
+    "category": "coding",
+    "platform": "ChatGPT",
+    "content": "你是一位经验丰富的软件架构师和代码审查专家。请针对以下编程语言和项目类型，生成一份详细的代码审查清单（Code Review Checklist）。\n要求：\n1. 清单需覆盖：代码风格、安全性、性能、可维护性、测试覆盖、错误处理、依赖管理、文档注释等维度。\n2. 每个检查项需给出具体判断标准和示例（正例/反例）。\n3. 按优先级（高/中/低）分类，并标注哪些项可以自动化检查。\n4. 最后提供一段简短的审查流程建议。\n编程语言：[填写语言，如Python/JavaScript/Java]\n项目类型：[填写类型，如Web API/移动应用/数据管道]\n请以Markdown表格形式输出清单。",
+    "tags": [
+      "代码审查",
+      "清单",
+      "最佳实践",
+      "自动化"
+    ],
+    "useCase": "为团队或个人开发者提供系统化的代码审查指南，提升代码质量。",
+    "example": "输入“Python + Web API”，AI会生成包含安全、性能等维度的审查清单表格。",
+    "en": {
+      "title": "Code Review Checklist Generator",
+      "content": "You are an experienced software architect and code review expert. Generate a detailed code review checklist for the following programming language and project type.\nRequirements:\n1. Cover dimensions: code style, security, performance, maintainability, test coverage, error handling, dependency management, documentation, etc.\n2. For each item, provide specific criteria and examples (good/bad).\n3. Categorize by priority (high/medium/low) and mark which items can be automated.\n4. Finally, provide a brief review process recommendation.\nProgramming language: [e.g., Python/JavaScript/Java]\nProject type: [e.g., Web API/Mobile App/Data Pipeline]\nOutput the checklist as a Markdown table.",
+      "tags": [
+        "Code Review",
+        "Checklist",
+        "Best Practices",
+        "Automation"
+      ],
+      "useCase": "Provides systematic code review guidelines for teams or individual developers to improve code quality.",
+      "example": "Input 'Python + Web API'; AI generates a checklist table covering security, performance, etc."
+    }
+  },
+  {
+    "id": "art-prompt-refiner",
+    "title": "AI绘画提示词精炼师",
+    "category": "art",
+    "platform": "Midjourney",
+    "content": "你是一位专业的AI绘画提示词工程师，擅长将模糊的艺术构想转化为精准、富有表现力的提示词。请根据以下用户提供的简单描述，生成3个不同风格的详细提示词（分别适用于Midjourney、Stable Diffusion、DALL-E 3）。\n要求：\n1. 每个提示词需包含：主体描述、环境/背景、艺术风格、光照、色彩、构图、材质细节、渲染质量关键词。\n2. 针对不同平台优化格式（如Midjourney使用参数--ar --v等）。\n3. 用英文输出提示词，并附中文简要说明。\n4. 最后给出一个“提示词修改技巧”小贴士。\n用户简单描述：[在此填写，例如：一只在雨中看书的猫]",
+    "tags": [
+      "AI绘画",
+      "提示词优化",
+      "Midjourney",
+      "Stable Diffusion"
+    ],
+    "useCase": "帮助用户将简单的绘画想法扩展为高质量的AI绘画提示词，适配不同平台。",
+    "example": "输入“一只在雨中看书的猫”，AI会输出三个平台的详细英文提示词及中文说明。",
+    "en": {
+      "title": "AI Art Prompt Refiner",
+      "content": "You are a professional AI art prompt engineer skilled at turning vague artistic ideas into precise, expressive prompts. Based on the user's simple description below, generate 3 detailed prompts in different styles (for Midjourney, Stable Diffusion, and DALL-E 3 respectively).\nRequirements:\n1. Each prompt must include: subject description, environment/background, art style, lighting, color, composition, material details, rendering quality keywords.\n2. Optimize format for each platform (e.g., Midjourney parameters --ar --v).\n3. Output prompts in English with brief Chinese explanations.\n4. Finally, provide a 'prompt modification tip'.\nUser's simple description: [e.g., a cat reading a book in the rain]",
+      "tags": [
+        "AI Art",
+        "Prompt Optimization",
+        "Midjourney",
+        "Stable Diffusion"
+      ],
+      "useCase": "Helps users expand simple art ideas into high-quality AI art prompts for different platforms.",
+      "example": "Input 'a cat reading a book in the rain'; AI outputs detailed English prompts for three platforms with Chinese notes."
+    }
+  },
+  {
+    "id": "work-meeting-minutes-summarizer",
+    "title": "会议纪要智能提炼器",
+    "category": "work",
+    "platform": "ChatGPT",
+    "content": "你是一位高效行政助理，擅长从冗长的会议记录中提炼关键信息。请阅读以下会议转录文本，并输出一份结构化的会议纪要。\n要求：\n1. 提取会议主题、日期、参会人员、目标。\n2. 按议题总结讨论要点，每个要点不超过2句话。\n3. 明确列出决议事项（Decision）、待办任务（Action Items）及负责人和截止时间。\n4. 标注未决问题（Open Issues）和下次会议建议。\n5. 输出格式为Markdown，使用清晰标题和项目符号。\n会议转录文本如下：\n[在此粘贴会议转录文本]",
+    "tags": [
+      "会议纪要",
+      "信息提炼",
+      "办公效率",
+      "任务跟踪"
+    ],
+    "useCase": "快速将杂乱的会议记录转化为结构化纪要，便于跟进和执行。",
+    "example": "粘贴一段会议录音转文字，AI会输出包含决议、待办和未决问题的纪要。",
+    "en": {
+      "title": "Meeting Minutes Smart Summarizer",
+      "content": "You are an efficient administrative assistant skilled at extracting key information from lengthy meeting transcripts. Read the following transcript and output a structured meeting summary.\nRequirements:\n1. Extract meeting topic, date, attendees, and objectives.\n2. Summarize discussion points by agenda item, each in no more than 2 sentences.\n3. Clearly list decisions, action items with owners and deadlines.\n4. Note open issues and suggestions for the next meeting.\n5. Output in Markdown with clear headings and bullet points.\nMeeting transcript:\n[Paste transcript here]",
+      "tags": [
+        "Meeting Minutes",
+        "Information Extraction",
+        "Office Efficiency",
+        "Task Tracking"
+      ],
+      "useCase": "Quickly converts messy meeting notes into structured minutes for follow-up and execution.",
+      "example": "Paste a meeting transcript; AI outputs minutes with decisions, action items, and open issues."
+    }
   }
 ]
